@@ -3,7 +3,7 @@ image:
   # shortcodeWidths: [600, 900, 1300] # custom widths for shortcode use in markdown files. If unset defaults to widths
   # renderHookWidths: [600, 900, 1300] # custom widths for render hook use in markdown files. If unset defaults to shortcode widths
   densities: [1,2] # densities which are output when an image width is specified
-  formats: [original, webp] # set output formats. options are `original`, `bmp`, `gif`, `jpeg`, `jpg`, `png`, `tif`, `tiff`, and `webp`.
+  formats: [original, webp] # set output formats. options are `original`, `avif`, `bmp`, `gif`, `jpeg`, `jpg`, `png`, `tif`, `tiff`, and `webp`.
   class: img-fluid # default image class if no class is specified
   figure_class: figure # default figure class
   figcaption_class: figure-caption # default figcaption class
