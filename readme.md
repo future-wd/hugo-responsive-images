@@ -287,7 +287,7 @@ params:
     # shortcode_widths: [600, 900, 1300] # custom widths for shortcode use in markdown files. If unset defaults to widths
     # render_hook_widths: [600, 900, 1300] # custom widths for render hook use in markdown files. If unset defaults to shortcode widths
     densities: [1,2] # densities which are output when an image width is specified
-    formats: [webp, original] # set output formats. options are `original`, `bmp`, `gif`, `jpeg`, `jpg`, `png`, `tif`, `tiff`, and `webp`. In order of least supported to most supported. For "image_only" the first format will be used.
+    formats: [webp, original] # set output formats. options are `original`, `avif`, `bmp`, `gif`, `jpeg`, `jpg`, `png`, `tif`, `tiff`, and `webp`. In order of least supported to most supported. For "image_only" the first format will be used.
     class: img-fluid # default image class if no class is specified
     figure_class: "figure img-fluid" # default figure class
     figure_image_class: "figure-img img-fluid" # default figure image class (appended to image class) ## USE .class to override outside of config
@@ -558,7 +558,7 @@ Test site resides in /.testSite
 | widths       | YES | YES | YES | YES | Widths for responsive width image generation | [600, 900, 1300] |
 | width        | YES | YES | YES | NO  | Set widths for fixed with image. Disables widths | 'null' |
 | densities    | YES | YES | YES | YES | Densities for fixed with image generation | [1,2] |
-| formats      | YES | YES | YES | YES | Image formats to generate. Cannot set to just "webp". In order of browser support. | ["original", "webp" ] |
+| formats      | YES | YES | YES | YES | Image formats to generate. Cannot set to just "avif" or "webp". In order of browser support. | ["original", "webp" ] |
 | provider     | YES | YES | YES | YES | External image processing provider. Only netlify supported for now | `null`|
 | loading      | YES | YES | YES | YES | auto/lazy/lazysizes - Type of image loading | `"auto"` |
 | sizes        | YES | YES | YES | NO  | [string] - Image sizes for responsive widths images | `"100vw"` |
